@@ -1,0 +1,281 @@
+Order Date,Customer City,Item Id,Product Name,Variant Description,MRP,Selling Price,Stock Status,Units Sold,platform
+01-12-2026,Mumbai,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.5,In Stock,39,Blinkit
+01-12-2026,Mumbai,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,26,Blinkit
+01-12-2026,Mumbai,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,49.8,In Stock,88,Blinkit
+01-12-2026,Mumbai,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.1,In Stock,94,Blinkit
+01-12-2026,Mumbai,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.1,In Stock,84,Blinkit
+01-12-2026,Delhi,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.3,In Stock,31,Blinkit
+01-12-2026,Delhi,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,28,Blinkit
+01-12-2026,Delhi,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,50.6,In Stock,90,Blinkit
+01-12-2026,Delhi,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.3,In Stock,92,Blinkit
+01-12-2026,Delhi,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.2,In Stock,48,Blinkit
+01-12-2026,Bengaluru,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.0,In Stock,94,Blinkit
+01-12-2026,Bengaluru,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,93,Blinkit
+01-12-2026,Bengaluru,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,52.1,In Stock,26,Blinkit
+01-12-2026,Bengaluru,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.8,Out of Stock,0,Blinkit
+01-12-2026,Bengaluru,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.1,In Stock,37,Blinkit
+01-12-2026,Lucknow,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.5,In Stock,38,Blinkit
+01-12-2026,Lucknow,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,93,Blinkit
+01-12-2026,Lucknow,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,44.0,In Stock,107,Blinkit
+01-12-2026,Lucknow,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.1,In Stock,94,Blinkit
+01-12-2026,Lucknow,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.9,In Stock,44,Blinkit
+02-12-2026,Mumbai,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.6,In Stock,90,Blinkit
+02-12-2026,Mumbai,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,92,Blinkit
+02-12-2026,Mumbai,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,49.8,In Stock,46,Blinkit
+02-12-2026,Mumbai,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.4,In Stock,88,Blinkit
+02-12-2026,Mumbai,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.7,In Stock,60,Blinkit
+02-12-2026,Delhi,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.7,In Stock,78,Blinkit
+02-12-2026,Delhi,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,51,Blinkit
+02-12-2026,Delhi,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,53.0,In Stock,109,Blinkit
+02-12-2026,Delhi,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.6,In Stock,30,Blinkit
+02-12-2026,Delhi,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.9,In Stock,87,Blinkit
+02-12-2026,Bengaluru,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.8,In Stock,63,Blinkit
+02-12-2026,Bengaluru,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,56,Blinkit
+02-12-2026,Bengaluru,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,52.2,In Stock,29,Blinkit
+02-12-2026,Bengaluru,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.1,In Stock,73,Blinkit
+02-12-2026,Bengaluru,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.3,In Stock,63,Blinkit
+02-12-2026,Lucknow,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.2,In Stock,82,Blinkit
+02-12-2026,Lucknow,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,105,Blinkit
+02-12-2026,Lucknow,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,44.0,In Stock,91,Blinkit
+02-12-2026,Lucknow,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.5,In Stock,60,Blinkit
+02-12-2026,Lucknow,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.5,In Stock,64,Blinkit
+03-12-2026,Mumbai,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.0,In Stock,94,Blinkit
+03-12-2026,Mumbai,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,28,Blinkit
+03-12-2026,Mumbai,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,53.2,In Stock,54,Blinkit
+03-12-2026,Mumbai,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.4,In Stock,105,Blinkit
+03-12-2026,Mumbai,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.1,In Stock,113,Blinkit
+03-12-2026,Delhi,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.1,In Stock,102,Blinkit
+03-12-2026,Delhi,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,107,Blinkit
+03-12-2026,Delhi,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,53.1,In Stock,56,Blinkit
+03-12-2026,Delhi,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.6,In Stock,105,Blinkit
+03-12-2026,Delhi,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.6,In Stock,79,Blinkit
+03-12-2026,Bengaluru,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.6,In Stock,98,Blinkit
+03-12-2026,Bengaluru,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,27,Blinkit
+03-12-2026,Bengaluru,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,50.5,In Stock,56,Blinkit
+03-12-2026,Bengaluru,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.1,Out of Stock,0,Blinkit
+03-12-2026,Bengaluru,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.4,In Stock,70,Blinkit
+03-12-2026,Lucknow,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.5,In Stock,83,Blinkit
+03-12-2026,Lucknow,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,77,Blinkit
+03-12-2026,Lucknow,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,44.0,In Stock,55,Blinkit
+03-12-2026,Lucknow,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.7,In Stock,75,Blinkit
+03-12-2026,Lucknow,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.4,In Stock,55,Blinkit
+04-12-2026,Mumbai,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.1,In Stock,65,Blinkit
+04-12-2026,Mumbai,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,68,Blinkit
+04-12-2026,Mumbai,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,53.7,In Stock,39,Blinkit
+04-12-2026,Mumbai,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.1,In Stock,39,Blinkit
+04-12-2026,Mumbai,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.4,In Stock,49,Blinkit
+04-12-2026,Delhi,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.0,In Stock,95,Blinkit
+04-12-2026,Delhi,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,56,Blinkit
+04-12-2026,Delhi,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,49.5,In Stock,73,Blinkit
+04-12-2026,Delhi,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.4,In Stock,98,Blinkit
+04-12-2026,Delhi,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.9,In Stock,36,Blinkit
+04-12-2026,Bengaluru,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.1,In Stock,85,Blinkit
+04-12-2026,Bengaluru,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,103,Blinkit
+04-12-2026,Bengaluru,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,52.5,In Stock,26,Blinkit
+04-12-2026,Bengaluru,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.4,In Stock,119,Blinkit
+04-12-2026,Bengaluru,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.5,In Stock,107,Blinkit
+04-12-2026,Lucknow,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.3,In Stock,70,Blinkit
+04-12-2026,Lucknow,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,70,Blinkit
+04-12-2026,Lucknow,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,44.0,In Stock,101,Blinkit
+04-12-2026,Lucknow,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.3,In Stock,44,Blinkit
+04-12-2026,Lucknow,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.1,In Stock,46,Blinkit
+05-12-2026,Mumbai,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.7,In Stock,34,Blinkit
+05-12-2026,Mumbai,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,26,Blinkit
+05-12-2026,Mumbai,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,50.0,In Stock,92,Blinkit
+05-12-2026,Mumbai,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.1,In Stock,32,Blinkit
+05-12-2026,Mumbai,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.5,In Stock,98,Blinkit
+05-12-2026,Delhi,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.0,In Stock,46,Blinkit
+05-12-2026,Delhi,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,39,Blinkit
+05-12-2026,Delhi,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,52.3,In Stock,64,Blinkit
+05-12-2026,Delhi,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.5,In Stock,80,Blinkit
+05-12-2026,Delhi,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.2,In Stock,82,Blinkit
+05-12-2026,Bengaluru,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.6,In Stock,79,Blinkit
+05-12-2026,Bengaluru,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,59,Blinkit
+05-12-2026,Bengaluru,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,49.9,In Stock,33,Blinkit
+05-12-2026,Bengaluru,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.6,Out of Stock,0,Blinkit
+05-12-2026,Bengaluru,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.2,In Stock,81,Blinkit
+05-12-2026,Lucknow,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.3,In Stock,40,Blinkit
+05-12-2026,Lucknow,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,46,Blinkit
+05-12-2026,Lucknow,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,44.0,In Stock,87,Blinkit
+05-12-2026,Lucknow,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.3,In Stock,108,Blinkit
+05-12-2026,Lucknow,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.9,In Stock,23,Blinkit
+06-12-2026,Mumbai,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.2,In Stock,58,Blinkit
+06-12-2026,Mumbai,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,31,Blinkit
+06-12-2026,Mumbai,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,52.6,In Stock,53,Blinkit
+06-12-2026,Mumbai,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.4,In Stock,41,Blinkit
+06-12-2026,Mumbai,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.6,In Stock,48,Blinkit
+06-12-2026,Delhi,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.9,In Stock,119,Blinkit
+06-12-2026,Delhi,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,101,Blinkit
+06-12-2026,Delhi,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,50.5,In Stock,120,Blinkit
+06-12-2026,Delhi,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.8,In Stock,44,Blinkit
+06-12-2026,Delhi,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.3,In Stock,71,Blinkit
+06-12-2026,Bengaluru,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.2,In Stock,49,Blinkit
+06-12-2026,Bengaluru,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,83,Blinkit
+06-12-2026,Bengaluru,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,51.1,In Stock,23,Blinkit
+06-12-2026,Bengaluru,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.8,In Stock,55,Blinkit
+06-12-2026,Bengaluru,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.8,In Stock,44,Blinkit
+06-12-2026,Lucknow,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.1,In Stock,64,Blinkit
+06-12-2026,Lucknow,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,112,Blinkit
+06-12-2026,Lucknow,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,44.0,In Stock,66,Blinkit
+06-12-2026,Lucknow,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.1,In Stock,33,Blinkit
+06-12-2026,Lucknow,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.4,In Stock,45,Blinkit
+07-12-2026,Mumbai,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.5,In Stock,81,Blinkit
+07-12-2026,Mumbai,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,98,Blinkit
+07-12-2026,Mumbai,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,53.2,In Stock,81,Blinkit
+07-12-2026,Mumbai,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.7,In Stock,64,Blinkit
+07-12-2026,Mumbai,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.3,In Stock,30,Blinkit
+07-12-2026,Delhi,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.3,In Stock,35,Blinkit
+07-12-2026,Delhi,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,120,Blinkit
+07-12-2026,Delhi,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,52.6,In Stock,45,Blinkit
+07-12-2026,Delhi,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.4,In Stock,42,Blinkit
+07-12-2026,Delhi,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.7,In Stock,101,Blinkit
+07-12-2026,Bengaluru,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.5,In Stock,112,Blinkit
+07-12-2026,Bengaluru,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,71,Blinkit
+07-12-2026,Bengaluru,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,52.8,In Stock,30,Blinkit
+07-12-2026,Bengaluru,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.6,Out of Stock,0,Blinkit
+07-12-2026,Bengaluru,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.3,In Stock,36,Blinkit
+07-12-2026,Lucknow,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.0,In Stock,95,Blinkit
+07-12-2026,Lucknow,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,103,Blinkit
+07-12-2026,Lucknow,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,44.0,In Stock,96,Blinkit
+07-12-2026,Lucknow,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.8,In Stock,104,Blinkit
+07-12-2026,Lucknow,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.5,In Stock,39,Blinkit
+01-12-2026,Mumbai,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.9,In Stock,36,Zepto
+01-12-2026,Mumbai,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,112,Zepto
+01-12-2026,Mumbai,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,52.4,In Stock,87,Zepto
+01-12-2026,Mumbai,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.6,In Stock,37,Zepto
+01-12-2026,Mumbai,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.7,In Stock,44,Zepto
+01-12-2026,Delhi,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.3,In Stock,47,Zepto
+01-12-2026,Delhi,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,47,Zepto
+01-12-2026,Delhi,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,50.8,In Stock,50,Zepto
+01-12-2026,Delhi,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.6,In Stock,61,Zepto
+01-12-2026,Delhi,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.4,In Stock,73,Zepto
+01-12-2026,Bengaluru,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.3,In Stock,27,Zepto
+01-12-2026,Bengaluru,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,65,Zepto
+01-12-2026,Bengaluru,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,53.4,In Stock,104,Zepto
+01-12-2026,Bengaluru,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.5,In Stock,86,Zepto
+01-12-2026,Bengaluru,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.7,In Stock,84,Zepto
+01-12-2026,Lucknow,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.2,In Stock,39,Zepto
+01-12-2026,Lucknow,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,22,Zepto
+01-12-2026,Lucknow,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,44.0,In Stock,119,Zepto
+01-12-2026,Lucknow,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.1,In Stock,20,Zepto
+01-12-2026,Lucknow,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.2,In Stock,39,Zepto
+02-12-2026,Mumbai,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,15.0,In Stock,80,Zepto
+02-12-2026,Mumbai,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,35,Zepto
+02-12-2026,Mumbai,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,51.9,In Stock,61,Zepto
+02-12-2026,Mumbai,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.5,In Stock,87,Zepto
+02-12-2026,Mumbai,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.9,In Stock,120,Zepto
+02-12-2026,Delhi,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.2,In Stock,91,Zepto
+02-12-2026,Delhi,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,44,Zepto
+02-12-2026,Delhi,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,50.7,In Stock,118,Zepto
+02-12-2026,Delhi,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.1,In Stock,77,Zepto
+02-12-2026,Delhi,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.9,In Stock,117,Zepto
+02-12-2026,Bengaluru,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.4,In Stock,28,Zepto
+02-12-2026,Bengaluru,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,98,Zepto
+02-12-2026,Bengaluru,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,53.8,In Stock,97,Zepto
+02-12-2026,Bengaluru,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.4,In Stock,108,Zepto
+02-12-2026,Bengaluru,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.4,In Stock,85,Zepto
+02-12-2026,Lucknow,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.9,In Stock,81,Zepto
+02-12-2026,Lucknow,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,51,Zepto
+02-12-2026,Lucknow,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,44.0,In Stock,53,Zepto
+02-12-2026,Lucknow,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.7,In Stock,45,Zepto
+02-12-2026,Lucknow,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.3,In Stock,37,Zepto
+03-12-2026,Mumbai,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,15.0,In Stock,70,Zepto
+03-12-2026,Mumbai,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,29,Zepto
+03-12-2026,Mumbai,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,52.5,In Stock,74,Zepto
+03-12-2026,Mumbai,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.1,In Stock,105,Zepto
+03-12-2026,Mumbai,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.5,In Stock,35,Zepto
+03-12-2026,Delhi,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.4,In Stock,39,Zepto
+03-12-2026,Delhi,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,102,Zepto
+03-12-2026,Delhi,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,52.4,In Stock,38,Zepto
+03-12-2026,Delhi,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.2,In Stock,37,Zepto
+03-12-2026,Delhi,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.5,In Stock,48,Zepto
+03-12-2026,Bengaluru,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.2,In Stock,32,Zepto
+03-12-2026,Bengaluru,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,82,Zepto
+03-12-2026,Bengaluru,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,50.2,In Stock,105,Zepto
+03-12-2026,Bengaluru,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.7,In Stock,40,Zepto
+03-12-2026,Bengaluru,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.1,In Stock,85,Zepto
+03-12-2026,Lucknow,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.6,In Stock,73,Zepto
+03-12-2026,Lucknow,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,60,Zepto
+03-12-2026,Lucknow,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,44.0,In Stock,66,Zepto
+03-12-2026,Lucknow,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.0,In Stock,90,Zepto
+03-12-2026,Lucknow,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.7,In Stock,110,Zepto
+04-12-2026,Mumbai,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,15.0,In Stock,62,Zepto
+04-12-2026,Mumbai,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,57,Zepto
+04-12-2026,Mumbai,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,51.8,In Stock,28,Zepto
+04-12-2026,Mumbai,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.1,In Stock,120,Zepto
+04-12-2026,Mumbai,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.4,In Stock,33,Zepto
+04-12-2026,Delhi,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.1,In Stock,54,Zepto
+04-12-2026,Delhi,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,119,Zepto
+04-12-2026,Delhi,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,50.3,In Stock,116,Zepto
+04-12-2026,Delhi,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.1,In Stock,74,Zepto
+04-12-2026,Delhi,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.4,In Stock,106,Zepto
+04-12-2026,Bengaluru,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.3,In Stock,53,Zepto
+04-12-2026,Bengaluru,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,88,Zepto
+04-12-2026,Bengaluru,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,53.5,In Stock,93,Zepto
+04-12-2026,Bengaluru,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.4,In Stock,61,Zepto
+04-12-2026,Bengaluru,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.1,In Stock,27,Zepto
+04-12-2026,Lucknow,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.3,In Stock,43,Zepto
+04-12-2026,Lucknow,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,29,Zepto
+04-12-2026,Lucknow,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,44.0,In Stock,22,Zepto
+04-12-2026,Lucknow,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.5,In Stock,53,Zepto
+04-12-2026,Lucknow,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.1,In Stock,48,Zepto
+05-12-2026,Mumbai,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,15.0,In Stock,35,Zepto
+05-12-2026,Mumbai,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,63,Zepto
+05-12-2026,Mumbai,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,53.9,In Stock,73,Zepto
+05-12-2026,Mumbai,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.7,In Stock,54,Zepto
+05-12-2026,Mumbai,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.0,In Stock,25,Zepto
+05-12-2026,Delhi,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.8,In Stock,50,Zepto
+05-12-2026,Delhi,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,40,Zepto
+05-12-2026,Delhi,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,50.7,In Stock,43,Zepto
+05-12-2026,Delhi,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.2,In Stock,59,Zepto
+05-12-2026,Delhi,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.0,In Stock,87,Zepto
+05-12-2026,Bengaluru,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.2,In Stock,57,Zepto
+05-12-2026,Bengaluru,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,106,Zepto
+05-12-2026,Bengaluru,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,50.3,In Stock,64,Zepto
+05-12-2026,Bengaluru,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.6,In Stock,52,Zepto
+05-12-2026,Bengaluru,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.1,In Stock,22,Zepto
+05-12-2026,Lucknow,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.2,In Stock,90,Zepto
+05-12-2026,Lucknow,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,85,Zepto
+05-12-2026,Lucknow,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,44.0,In Stock,77,Zepto
+05-12-2026,Lucknow,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.1,In Stock,103,Zepto
+05-12-2026,Lucknow,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.7,In Stock,83,Zepto
+06-12-2026,Mumbai,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,15.0,In Stock,70,Zepto
+06-12-2026,Mumbai,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,59,Zepto
+06-12-2026,Mumbai,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,52.5,In Stock,49,Zepto
+06-12-2026,Mumbai,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.3,In Stock,110,Zepto
+06-12-2026,Mumbai,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.2,In Stock,37,Zepto
+06-12-2026,Delhi,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.6,In Stock,64,Zepto
+06-12-2026,Delhi,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,36,Zepto
+06-12-2026,Delhi,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,49.6,In Stock,100,Zepto
+06-12-2026,Delhi,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.6,In Stock,52,Zepto
+06-12-2026,Delhi,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.7,In Stock,27,Zepto
+06-12-2026,Bengaluru,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.1,In Stock,68,Zepto
+06-12-2026,Bengaluru,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,105,Zepto
+06-12-2026,Bengaluru,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,53.8,In Stock,96,Zepto
+06-12-2026,Bengaluru,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.2,In Stock,57,Zepto
+06-12-2026,Bengaluru,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.1,In Stock,43,Zepto
+06-12-2026,Lucknow,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.3,In Stock,77,Zepto
+06-12-2026,Lucknow,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,66,Zepto
+06-12-2026,Lucknow,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,44.0,In Stock,90,Zepto
+06-12-2026,Lucknow,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.3,In Stock,24,Zepto
+06-12-2026,Lucknow,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.5,In Stock,59,Zepto
+07-12-2026,Mumbai,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.3,In Stock,43,Zepto
+07-12-2026,Mumbai,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,68,Zepto
+07-12-2026,Mumbai,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,49.9,In Stock,55,Zepto
+07-12-2026,Mumbai,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.4,In Stock,45,Zepto
+07-12-2026,Mumbai,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.4,In Stock,119,Zepto
+07-12-2026,Delhi,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.0,In Stock,53,Zepto
+07-12-2026,Delhi,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,38,Zepto
+07-12-2026,Delhi,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,51.3,In Stock,25,Zepto
+07-12-2026,Delhi,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.3,In Stock,58,Zepto
+07-12-2026,Delhi,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.5,In Stock,49,Zepto
+07-12-2026,Bengaluru,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,18.1,In Stock,87,Zepto
+07-12-2026,Bengaluru,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,39,Zepto
+07-12-2026,Bengaluru,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,52.4,In Stock,111,Zepto
+07-12-2026,Bengaluru,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.6,In Stock,96,Zepto
+07-12-2026,Bengaluru,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,18.6,In Stock,61,Zepto
+07-12-2026,Lucknow,SS-CHIPS-52,Sunrise Snacks Classic Salted Chips 52 g,52 g,20,19.2,In Stock,83,Zepto
+07-12-2026,Lucknow,SS-CHIPS-52-X3,Sunrise Snacks Classic Salted Chips Combo (3 x 52 g),3 x 52 g,60,44.0,In Stock,112,Zepto
+07-12-2026,Lucknow,SS-NAMKEEN-200,Sunrise Snacks Bhujia 200 g,200 g,55,44.0,In Stock,38,Zepto
+07-12-2026,Lucknow,SS-RINGS-30,Sunrise Snacks Rings 30 g,30 g,10,9.0,In Stock,111,Zepto
+07-12-2026,Lucknow,SS-PUFFS-60,Sunrise Snacks Puffs 60 g,60 g,20,19.4,In Stock,100,Zepto
